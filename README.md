@@ -2,6 +2,7 @@
 
 # **AI‑2 Temporal Governance Architecture — Autonomous Compliance Substrate (2003–2026)**
 ### **The 22-Year White-Box Substrate for AI-2 Autonomous Systems (2003–2026)**
+2003: Behavioral History + Bounded Allocation → 2025–2026: Temporal Governance + Verifiable AI Execution
 
 [![USPTO Prior Art](https://img.shields.io/badge/USPTO-US20040133469A1-blue.svg)](https://patents.google.com/patent/US20040133469A1/en)
 [![Lens Permanent Record](https://img.shields.io/badge/Lens.org-021--070--516--125--054-green.svg)](https://www.lens.org/lens/search/patent/list?q=reference_cited.patent.lens_id:021-070-516-125-054)
